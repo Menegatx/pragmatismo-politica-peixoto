@@ -1,9 +1,23 @@
 {
-  "total_contratado": 190200.0,
-  "total_fornecedores": 2,
-  "hhi_index": 6321.99,
+  "total_contratado": 1690200.0,
+  "total_fornecedores": 3,
+  "hhi_index": 7956.07,
   "top10_share": 100.0,
   "suppliers": [
+    {
+      "cnpj_cpf": "18009871000131",
+      "razao_social": "PANTANAL GESTAO E TECNOLOGIA LTDA",
+      "total_valor": 1500000.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saneamento & Limpeza"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000003/2024"
+      ],
+      "share_percent": 88.74689385871494
+    },
     {
       "cnpj_cpf": "22807196000163",
       "razao_social": "SCHNEIDER E MUNHOZ ADVOGADOS ASSOCIADOS",
@@ -16,7 +30,7 @@
       "contratos": [
         "03238631000131-2-000001/2024"
       ],
-      "share_percent": 75.70977917981072
+      "share_percent": 8.519701810436635
     },
     {
       "cnpj_cpf": "19509699000148",
@@ -30,7 +44,7 @@
       "contratos": [
         "03238631000131-2-000002/2024"
       ],
-      "share_percent": 24.290220820189273
+      "share_percent": 2.7334043308484204
     }
   ]
 }
