@@ -1,7 +1,7 @@
 {
-  "total_contratado": 1690200.0,
-  "total_fornecedores": 3,
-  "hhi_index": 7956.07,
+  "total_contratado": 3725049.0,
+  "total_fornecedores": 7,
+  "hhi_index": 2624.3,
   "top10_share": 100.0,
   "suppliers": [
     {
@@ -16,7 +16,49 @@
       "contratos": [
         "03238631000131-2-000003/2024"
       ],
-      "share_percent": 88.74689385871494
+      "share_percent": 40.26792667693767
+    },
+    {
+      "cnpj_cpf": "03411908000186",
+      "razao_social": "GREEN FARMACEUTICA LTDA",
+      "total_valor": 845750.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000012/2024"
+      ],
+      "share_percent": 22.704399324680026
+    },
+    {
+      "cnpj_cpf": "18942774000105",
+      "razao_social": "PRADO MEDICAMENTOS E SERVICOS LTDA",
+      "total_valor": 637115.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000011/2024"
+      ],
+      "share_percent": 17.103533403184766
+    },
+    {
+      "cnpj_cpf": "21227039000116",
+      "razao_social": "LIFE CENTER COMÉRCIO E DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+      "total_valor": 494004.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000013/2024"
+      ],
+      "share_percent": 13.261677900075947
     },
     {
       "cnpj_cpf": "22807196000163",
@@ -30,7 +72,21 @@
       "contratos": [
         "03238631000131-2-000001/2024"
       ],
-      "share_percent": 8.519701810436635
+      "share_percent": 3.8657209609860166
+    },
+    {
+      "cnpj_cpf": "11491749000103",
+      "razao_social": "SONAR EDITORA E COMERCIO DE LIVROS LTDA",
+      "total_valor": 57980.0,
+      "total_contratos": 1,
+      "setores": [
+        "Educação"
+      ],
+      "dispensas": 1,
+      "contratos": [
+        "03238631000131-2-000010/2024"
+      ],
+      "share_percent": 1.5564895924858975
     },
     {
       "cnpj_cpf": "19509699000148",
@@ -44,7 +100,7 @@
       "contratos": [
         "03238631000131-2-000002/2024"
       ],
-      "share_percent": 2.7334043308484204
+      "share_percent": 1.2402521416496803
     }
   ]
 }
