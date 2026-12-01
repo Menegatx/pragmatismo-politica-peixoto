@@ -1,22 +1,7 @@
 {
-  "total_contratado": 1500000.0,
-  "total_fornecedores": 1,
-  "hhi_index": 10000.0,
-  "top10_share": 100.0,
-  "suppliers": [
-    {
-      "cnpj_cpf": "18009871000131",
-      "razao_social": "PANTANAL GESTAO E TECNOLOGIA LTDA",
-      "total_valor": 1500000.0,
-      "total_contratos": 1,
-      "setores": [
-        "Saneamento & Limpeza"
-      ],
-      "dispensas": 0,
-      "contratos": [
-        "03238631000131-2-000003/2024"
-      ],
-      "share_percent": 100.0
-    }
-  ]
+  "total_contratado": 0,
+  "total_fornecedores": 0,
+  "hhi_index": 0,
+  "top10_share": 0,
+  "suppliers": []
 }
