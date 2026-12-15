@@ -128,8 +128,8 @@
       "total_valor": 2468144.73,
       "total_contratos": 4,
       "setores": [
-        "Saneamento & Limpeza",
         "Administração Geral & Outros",
+        "Saneamento & Limpeza",
         "Educação"
       ],
       "dispensas": 0,
@@ -247,8 +247,8 @@
       "total_contratos": 5,
       "setores": [
         "Administração Geral & Outros",
-        "Educação",
-        "Saúde"
+        "Saúde",
+        "Educação"
       ],
       "dispensas": 1,
       "contratos": [
@@ -660,8 +660,8 @@
       "total_valor": 460492.80000000005,
       "total_contratos": 2,
       "setores": [
-        "Saneamento & Limpeza",
-        "Administração Geral & Outros"
+        "Administração Geral & Outros",
+        "Saneamento & Limpeza"
       ],
       "dispensas": 0,
       "contratos": [
