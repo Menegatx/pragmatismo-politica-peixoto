@@ -1,36 +1,727 @@
 {
-  "total_contratado": 190200.0,
-  "total_fornecedores": 2,
-  "hhi_index": 6321.99,
-  "top10_share": 100.0,
+  "total_contratado": 7555251.32,
+  "total_fornecedores": 51,
+  "hhi_index": 2051.15,
+  "top10_share": 91.65,
   "suppliers": [
     {
-      "cnpj_cpf": "22807196000163",
-      "razao_social": "SCHNEIDER E MUNHOZ ADVOGADOS ASSOCIADOS",
-      "total_valor": 144000.0,
+      "cnpj_cpf": "47611383000289",
+      "razao_social": "HP CONSTRUTORA E EMPREENDIMENTOS LTDA",
+      "total_valor": 2840000.0,
       "total_contratos": 1,
       "setores": [
-        "Assessoria & Consultorias"
+        "Saúde"
       ],
-      "dispensas": 1,
+      "dispensas": 0,
       "contratos": [
-        "03238631000131-2-000001/2024"
+        "03238631000131-2-000024/2024"
       ],
-      "share_percent": 75.70977917981072
+      "share_percent": 37.589748900636174
     },
     {
-      "cnpj_cpf": "19509699000148",
-      "razao_social": "FERNANDO ROBERTO FOLLMANN",
-      "total_valor": 46200.0,
+      "cnpj_cpf": "05121635000160",
+      "razao_social": "R C MACCARI",
+      "total_valor": 1591845.92,
+      "total_contratos": 1,
+      "setores": [
+        "Educação"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000001/2025"
+      ],
+      "share_percent": 21.069397331444428
+    },
+    {
+      "cnpj_cpf": "55191360000100",
+      "razao_social": "SCARPIN EMBALAGENS E ARTIGOS DE FESTAS LTDA",
+      "total_valor": 785432.9,
+      "total_contratos": 1,
+      "setores": [
+        "Educação"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000005/2025"
+      ],
+      "share_percent": 10.395854045527635
+    },
+    {
+      "cnpj_cpf": "08775117000159",
+      "razao_social": "MOLINA GAS LTDA",
+      "total_valor": 357481.8,
       "total_contratos": 1,
       "setores": [
         "Administração Geral & Outros"
       ],
       "dispensas": 0,
       "contratos": [
-        "03238631000131-2-000002/2024"
+        "03238631000131-2-000029/2025"
       ],
-      "share_percent": 24.290220820189273
+      "share_percent": 4.73156728822093
+    },
+    {
+      "cnpj_cpf": "18942774000105",
+      "razao_social": "PRADO MEDICAMENTOS E SERVICOS LTDA",
+      "total_valor": 303243.51,
+      "total_contratos": 2,
+      "setores": [
+        "Administração Geral & Outros",
+        "Educação"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000002/2025",
+        "03238631000131-2-000013/2025"
+      ],
+      "share_percent": 4.013678660791392
+    },
+    {
+      "cnpj_cpf": "20357366000120",
+      "razao_social": "CYAN PAPELARIA E MATERIAIS DE INFORMATICA LTDA",
+      "total_valor": 294712.32999999996,
+      "total_contratos": 2,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000015/2024",
+        "03238631000131-2-000015/2025"
+      ],
+      "share_percent": 3.9007614375427546
+    },
+    {
+      "cnpj_cpf": "13657269000197",
+      "razao_social": "OXIGENIO DOIS IRMAOS LTDA",
+      "total_valor": 268144.5,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000027/2025"
+      ],
+      "share_percent": 3.549114233833323
+    },
+    {
+      "cnpj_cpf": "51647234000166",
+      "razao_social": "FC DISTRIBUIDORA TEXTIL LTDA",
+      "total_valor": 206433.25,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000020/2024"
+      ],
+      "share_percent": 2.7323148000853
+    },
+    {
+      "cnpj_cpf": "19496182000161",
+      "razao_social": "CAROLINE DISTRIBUIDORA DE MOVEIS E ARTIGOS DE DECORAÇÃO LTDA",
+      "total_valor": 177752.55,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000023/2024"
+      ],
+      "share_percent": 2.352702014418231
+    },
+    {
+      "cnpj_cpf": "12146604000120",
+      "razao_social": "AEROMIX AGENCIA DE VIAGENS E TURISMO LTDA",
+      "total_valor": 99567.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000025/2024"
+      ],
+      "share_percent": 1.31785159464424
+    },
+    {
+      "cnpj_cpf": "33664004000123",
+      "razao_social": "ELZA REZER FRUTUOSO & CIA LTDA",
+      "total_valor": 95407.4,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000014/2024"
+      ],
+      "share_percent": 1.2627958483318857
+    },
+    {
+      "cnpj_cpf": "50429806000178",
+      "razao_social": "LIMIT COMERCIAL LTDA",
+      "total_valor": 91650.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000017/2024"
+      ],
+      "share_percent": 1.213063551670178
+    },
+    {
+      "cnpj_cpf": "07515486000140",
+      "razao_social": "SILVA & GRANETTO LTDA",
+      "total_valor": 64763.42,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000016/2025"
+      ],
+      "share_percent": 0.8571974280797319
+    },
+    {
+      "cnpj_cpf": "09438182000151",
+      "razao_social": "MADELOTTO MADEIRAS INDUSTRIA E COMERCIO LTDA",
+      "total_valor": 36980.0,
+      "total_contratos": 1,
+      "setores": [
+        "Obras e Infraestrutura"
+      ],
+      "dispensas": 1,
+      "contratos": [
+        "03238631000131-2-000006/2025"
+      ],
+      "share_percent": 0.4894608853329316
+    },
+    {
+      "cnpj_cpf": "28857335000140",
+      "razao_social": "MAXIMA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS LTDA",
+      "total_valor": 30411.64,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000033/2024"
+      ],
+      "share_percent": 0.4025232081889236
+    },
+    {
+      "cnpj_cpf": "28480081000193",
+      "razao_social": "INOVA LASER E COMUNICAÇÃO VISUAL LTDA",
+      "total_valor": 30093.75,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000009/2025"
+      ],
+      "share_percent": 0.39831567111919713
+    },
+    {
+      "cnpj_cpf": "57650919000148",
+      "razao_social": "COMERCIAL COSTA FERREIRA LTDA.",
+      "total_valor": 29786.78,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000010/2025"
+      ],
+      "share_percent": 0.39425266928115893
+    },
+    {
+      "cnpj_cpf": "93577427000138",
+      "razao_social": "SSC SOLUCOES EM FORNECIMENTO DE MERCADORIAS LTDA",
+      "total_valor": 27322.14,
+      "total_contratos": 2,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000011/2025",
+        "03238631000131-2-000017/2025"
+      ],
+      "share_percent": 0.3616311204324041
+    },
+    {
+      "cnpj_cpf": "33210290000157",
+      "razao_social": "FRANCIELLY TAYNARA SILVA CAMPOS",
+      "total_valor": 24711.7,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000016/2024"
+      ],
+      "share_percent": 0.3270797879957221
+    },
+    {
+      "cnpj_cpf": "37247859000100",
+      "razao_social": "37.247.859 RAIMUNDO ALVES DA SILVA",
+      "total_valor": 17976.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saneamento & Limpeza"
+      ],
+      "dispensas": 1,
+      "contratos": [
+        "03238631000131-2-000028/2025"
+      ],
+      "share_percent": 0.23792722754853377
+    },
+    {
+      "cnpj_cpf": "06065614000138",
+      "razao_social": "SUPERMEDICA DISTRIBUIDORA HOSPITALAR LTDA",
+      "total_valor": 16600.7,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000026/2024"
+      ],
+      "share_percent": 0.21972399456858835
+    },
+    {
+      "cnpj_cpf": "02441945000174",
+      "razao_social": "TRAUM ARTIGOS ESPORTIVOS LTDA",
+      "total_valor": 14816.75,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000020/2025"
+      ],
+      "share_percent": 0.19611194085334543
+    },
+    {
+      "cnpj_cpf": "51995377000240",
+      "razao_social": "M. DA GUIA FERREIRA MENDES LTDA",
+      "total_valor": 14752.85,
+      "total_contratos": 2,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000008/2025",
+        "03238631000131-2-000018/2025"
+      ],
+      "share_percent": 0.19526617150308112
+    },
+    {
+      "cnpj_cpf": "02545557000133",
+      "razao_social": "COMERCIAL LUAR LTDA",
+      "total_valor": 13056.5,
+      "total_contratos": 1,
+      "setores": [
+        "Educação"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000003/2025"
+      ],
+      "share_percent": 0.17281357623984372
+    },
+    {
+      "cnpj_cpf": "31401798000107",
+      "razao_social": "DENTAL BH BRASIL COMERCIO DE PRODUTOS ODONTO-MEDICO-HOSPITALAR LTDA",
+      "total_valor": 11625.95,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000038/2024"
+      ],
+      "share_percent": 0.15387906381385605
+    },
+    {
+      "cnpj_cpf": "43044418000103",
+      "razao_social": "M TESTA ATACADO LTDA",
+      "total_valor": 11569.87,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000022/2025"
+      ],
+      "share_percent": 0.15313679863133925
+    },
+    {
+      "cnpj_cpf": "25106470000165",
+      "razao_social": "ROYAL MED HOSPITALAR LTDA",
+      "total_valor": 10160.25,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000032/2024"
+      ],
+      "share_percent": 0.13447931206608754
+    },
+    {
+      "cnpj_cpf": "52331094000185",
+      "razao_social": "D.E.A CALCADOS LTDA",
+      "total_valor": 8959.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000021/2025"
+      ],
+      "share_percent": 0.11857977478901388
+    },
+    {
+      "cnpj_cpf": "02375705000119",
+      "razao_social": "DENTAL SUL AMERICA COMERCIAL LTDA",
+      "total_valor": 8713.5,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000034/2024"
+      ],
+      "share_percent": 0.1153303792414413
+    },
+    {
+      "cnpj_cpf": "22382705000153",
+      "razao_social": "RMM SPORTS COMERCIO DE PRODUTOS ESPORTIVOS LTDA",
+      "total_valor": 8545.66,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000026/2025"
+      ],
+      "share_percent": 0.11310887802472201
+    },
+    {
+      "cnpj_cpf": "57087387000182",
+      "razao_social": "JDC COMERCIO E DISTRIBUICAO LTDA",
+      "total_valor": 8114.35,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000007/2025"
+      ],
+      "share_percent": 0.10740013344784406
+    },
+    {
+      "cnpj_cpf": "17472278000164",
+      "razao_social": "GOLDENPLUS COM. DE MED. E PROD. HOSPITALARES LTDA",
+      "total_valor": 6751.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000029/2024"
+      ],
+      "share_percent": 0.08935506860147704
+    },
+    {
+      "cnpj_cpf": "52415955000103",
+      "razao_social": "ALTO URUGUAI COMERCIO DE PRODUTOS HOSPITALARES LTDA",
+      "total_valor": 6118.0,
+      "total_contratos": 1,
+      "setores": [
+        "Educação"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000004/2025"
+      ],
+      "share_percent": 0.08097679006130004
+    },
+    {
+      "cnpj_cpf": "51053659000147",
+      "razao_social": "ROSA CAFE IMPORTS LTDA",
+      "total_valor": 5750.5,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000021/2024"
+      ],
+      "share_percent": 0.0761126236102494
+    },
+    {
+      "cnpj_cpf": "00329586000132",
+      "razao_social": "MAISA CAROLINA DUARTE FERREIRA LTDA",
+      "total_valor": 5538.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000025/2025"
+      ],
+      "share_percent": 0.07330001035624054
+    },
+    {
+      "cnpj_cpf": "12991532000117",
+      "razao_social": "JUARES LIMA DOS SANTOS",
+      "total_valor": 3892.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000039/2024"
+      ],
+      "share_percent": 0.05151383898636478
+    },
+    {
+      "cnpj_cpf": "14163479000191",
+      "razao_social": "EXITUS COMERCIAL PRODUTOS E SERVIÇOS LTDA",
+      "total_valor": 3297.53,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000024/2025"
+      ],
+      "share_percent": 0.043645536863491124
+    },
+    {
+      "cnpj_cpf": "21058617000138",
+      "razao_social": "CUIABA COMERCIO DE PRODUTOS LIMPEZA LTDA",
+      "total_valor": 2658.8,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000014/2025"
+      ],
+      "share_percent": 0.03519141703415897
+    },
+    {
+      "cnpj_cpf": "19717870000104",
+      "razao_social": "KIENTRO BRASIL LTDA",
+      "total_valor": 2596.2,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000027/2024"
+      ],
+      "share_percent": 0.034362854259095646
+    },
+    {
+      "cnpj_cpf": "51740794000160",
+      "razao_social": "YNEMED PRODUTOS MEDICOS E HOSPITALARES LTDA",
+      "total_valor": 2531.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000036/2024"
+      ],
+      "share_percent": 0.033499878333630335
+    },
+    {
+      "cnpj_cpf": "04724729000161",
+      "razao_social": "MAXLAB PRODUTOS PARA DIAGNOSTICOS E PESQUISAS LTDA",
+      "total_valor": 2503.2,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000028/2024"
+      ],
+      "share_percent": 0.03313192234087058
+    },
+    {
+      "cnpj_cpf": "19391064000199",
+      "razao_social": "LUVERMED DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+      "total_valor": 2224.5,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000030/2024"
+      ],
+      "share_percent": 0.029443097334318716
+    },
+    {
+      "cnpj_cpf": "57936143000127",
+      "razao_social": "NEXUS NEGOCIOS E SOLUCOES LTDA",
+      "total_valor": 2003.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000012/2025"
+      ],
+      "share_percent": 0.02651136163661065
+    },
+    {
+      "cnpj_cpf": "19316524000114",
+      "razao_social": "DELTA SHOP - DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA",
+      "total_valor": 1972.35,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000031/2024"
+      ],
+      "share_percent": 0.02610568353667949
+    },
+    {
+      "cnpj_cpf": "40223106000179",
+      "razao_social": "DARLU INDUSTRIA TEXTIL LTDA",
+      "total_valor": 1782.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000019/2024"
+      ],
+      "share_percent": 0.02358624385244143
+    },
+    {
+      "cnpj_cpf": "27518373000105",
+      "razao_social": "META COMERCIO DE FERRAGENS E FERRAMENTAS LTDA",
+      "total_valor": 1597.08,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000019/2025"
+      ],
+      "share_percent": 0.021138674709235215
+    },
+    {
+      "cnpj_cpf": "46973126000143",
+      "razao_social": "SSG SOLUCOES LTDA",
+      "total_valor": 909.6,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000022/2024"
+      ],
+      "share_percent": 0.012039308309865727
+    },
+    {
+      "cnpj_cpf": "04267668000150",
+      "razao_social": "DINAMO EXPRESS INDUSTRIA E COMERCIO LTDA",
+      "total_valor": 850.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000035/2024"
+      ],
+      "share_percent": 0.011250453016035474
+    },
+    {
+      "cnpj_cpf": "35215257000145",
+      "razao_social": "DENTAL PREMIUM LTDA",
+      "total_valor": 810.0,
+      "total_contratos": 1,
+      "setores": [
+        "Saúde"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000037/2024"
+      ],
+      "share_percent": 0.010721019932927922
+    },
+    {
+      "cnpj_cpf": "44673873000130",
+      "razao_social": "TIME PROMOCAO DE VENDAS E MARKETING LTDA",
+      "total_valor": 496.8,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000018/2024"
+      ],
+      "share_percent": 0.0065755588921957925
+    },
+    {
+      "cnpj_cpf": "43586456000198",
+      "razao_social": "FABRIPEC ESPORTES LTDA",
+      "total_valor": 337.79,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000023/2025"
+      ],
+      "share_percent": 0.004470930028572498
     }
   ]
 }
