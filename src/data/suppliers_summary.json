@@ -1,50 +1,7 @@
 {
-  "total_contratado": 1690200.0,
-  "total_fornecedores": 3,
-  "hhi_index": 7956.07,
-  "top10_share": 100.0,
-  "suppliers": [
-    {
-      "cnpj_cpf": "18009871000131",
-      "razao_social": "PANTANAL GESTAO E TECNOLOGIA LTDA",
-      "total_valor": 1500000.0,
-      "total_contratos": 1,
-      "setores": [
-        "Saneamento & Limpeza"
-      ],
-      "dispensas": 0,
-      "contratos": [
-        "03238631000131-2-000003/2024"
-      ],
-      "share_percent": 88.74689385871494
-    },
-    {
-      "cnpj_cpf": "22807196000163",
-      "razao_social": "SCHNEIDER E MUNHOZ ADVOGADOS ASSOCIADOS",
-      "total_valor": 144000.0,
-      "total_contratos": 1,
-      "setores": [
-        "Assessoria & Consultorias"
-      ],
-      "dispensas": 1,
-      "contratos": [
-        "03238631000131-2-000001/2024"
-      ],
-      "share_percent": 8.519701810436635
-    },
-    {
-      "cnpj_cpf": "19509699000148",
-      "razao_social": "FERNANDO ROBERTO FOLLMANN",
-      "total_valor": 46200.0,
-      "total_contratos": 1,
-      "setores": [
-        "Administração Geral & Outros"
-      ],
-      "dispensas": 0,
-      "contratos": [
-        "03238631000131-2-000002/2024"
-      ],
-      "share_percent": 2.7334043308484204
-    }
-  ]
+  "total_contratado": 0,
+  "total_fornecedores": 0,
+  "hhi_index": 0,
+  "top10_share": 0,
+  "suppliers": []
 }
