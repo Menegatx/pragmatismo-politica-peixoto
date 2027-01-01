@@ -1,7 +1,36 @@
 {
-  "total_contratado": 0,
-  "total_fornecedores": 0,
-  "hhi_index": 0,
-  "top10_share": 0,
-  "suppliers": []
+  "total_contratado": 190200.0,
+  "total_fornecedores": 2,
+  "hhi_index": 6321.99,
+  "top10_share": 100.0,
+  "suppliers": [
+    {
+      "cnpj_cpf": "22807196000163",
+      "razao_social": "SCHNEIDER E MUNHOZ ADVOGADOS ASSOCIADOS",
+      "total_valor": 144000.0,
+      "total_contratos": 1,
+      "setores": [
+        "Assessoria & Consultorias"
+      ],
+      "dispensas": 1,
+      "contratos": [
+        "03238631000131-2-000001/2024"
+      ],
+      "share_percent": 75.70977917981072
+    },
+    {
+      "cnpj_cpf": "19509699000148",
+      "razao_social": "FERNANDO ROBERTO FOLLMANN",
+      "total_valor": 46200.0,
+      "total_contratos": 1,
+      "setores": [
+        "Administração Geral & Outros"
+      ],
+      "dispensas": 0,
+      "contratos": [
+        "03238631000131-2-000002/2024"
+      ],
+      "share_percent": 24.290220820189273
+    }
+  ]
 }
